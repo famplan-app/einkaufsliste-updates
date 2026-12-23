@@ -1,6 +1,6 @@
 {
- "versionCode": 50,
- "versionName": "3.31",
- "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste.apk?v=50",
- "notes": "Labels können jetzt zu mehreren Läden gehören (z. B. DM für alle DM-Märkte): Label bearbeiten → Läden anhaken."
+ "versionCode": 51,
+ "versionName": "3.32",
+ "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste.apk?v=51",
+ "notes": "Eine Kachel pro Liste (z. B. DM mit allen DM-Märkten), die App nimmt automatisch den DM, in dem du stehst. Läden-Tab zeigt jetzt Listen und Läden zusammen."
 }
