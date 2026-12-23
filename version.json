@@ -1,6 +1,6 @@
 {
- "versionCode": 62,
- "versionName": "3.43",
- "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste.apk?v=62",
- "notes": "„Zurück“ aus einem Laden führt jetzt dorthin, wo du hergekommen bist (meist der Läden-Tab), nicht in die Optionen."
+ "versionCode": 63,
+ "versionName": "3.44",
+ "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste.apk?v=63",
+ "notes": "Bilder für Listen und Läden einpassen mit − / + (z. B. ganzes Logo). Läden & Listen: „Sortieren“ – Reihenfolge selbst festlegen."
 }
