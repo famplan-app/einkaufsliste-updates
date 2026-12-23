@@ -1,6 +1,6 @@
 {
- "versionCode": 49,
- "versionName": "3.30",
- "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste.apk?v=49",
- "notes": "Updates werden jetzt sofort nach dem Hochladen gefunden."
+ "versionCode": 50,
+ "versionName": "3.31",
+ "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste.apk?v=50",
+ "notes": "Labels können jetzt zu mehreren Läden gehören (z. B. DM für alle DM-Märkte): Label bearbeiten → Läden anhaken."
 }
