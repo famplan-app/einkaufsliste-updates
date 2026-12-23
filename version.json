@@ -1,6 +1,6 @@
 {
- "versionCode": 63,
- "versionName": "3.44",
- "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste.apk?v=63",
- "notes": "Bilder für Listen und Läden einpassen mit − / + (z. B. ganzes Logo). Läden & Listen: „Sortieren“ – Reihenfolge selbst festlegen."
+ "versionCode": 64,
+ "versionName": "3.45",
+ "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste.apk?v=64",
+ "notes": "Konto & Registrierung, Admin-Bereich (Nutzer, Premium, Fehler, Feedback, Kampagne), Premium-Seite (aktuell kostenlos), Erklär-Tour, Logos für bekannte Läden, Fuchs in Mint."
 }
