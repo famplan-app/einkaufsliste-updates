@@ -1,6 +1,6 @@
 {
- "versionCode": 56,
- "versionName": "3.37",
- "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste.apk?v=56",
- "notes": "Karte: „Hier ist der Laden“ sitzt jetzt oben unter der Suche, damit er nie hinter der Navigationsleiste verschwindet."
+ "versionCode": 57,
+ "versionName": "3.38",
+ "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste.apk?v=57",
+ "notes": "„+ Laden“ öffnet jetzt direkt das Fenster zum Anlegen, danach gleich den neuen Laden."
 }
