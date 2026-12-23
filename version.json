@@ -1,6 +1,6 @@
 {
- "versionCode": 47,
- "versionName": "3.28",
- "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste.apk?v=47",
- "notes": "Sucht jetzt bei jedem Öffnen der App nach Updates, wie FamPlan."
+ "versionCode": 48,
+ "versionName": "3.29",
+ "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste.apk?v=48",
+ "notes": "Test: Diese Meldung sollte direkt beim Öffnen der App erscheinen."
 }
