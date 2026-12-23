@@ -1,6 +1,6 @@
 {
- "versionCode": 54,
- "versionName": "3.35",
- "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste.apk?v=54",
- "notes": "Standort eines Ladens jetzt auch auf der Karte setzen: Laden bearbeiten → „Auf Karte“, Laden suchen, Pin hinschieben."
+ "versionCode": 55,
+ "versionName": "3.36",
+ "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste.apk?v=55",
+ "notes": "Karte repariert: Suche oben und „Hier ist der Laden“ unten sind jetzt immer sichtbar, Zoom nur so weit wie die Karte scharf ist."
 }
