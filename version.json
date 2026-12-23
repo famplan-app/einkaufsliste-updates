@@ -4,9 +4,9 @@
  "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste.apk?v=67",
  "notes": "Testphase: Premium ist gerade gratis zum Ausprobieren (in Tour und Premium-Seite). Neu: bestehende Einkaufslisten importieren (Optionen → Liste importieren oder „Teilen“ aus Bring!/Notizen). Testkanal für den Admin.",
  "test": {
-  "versionCode": 71,
-  "versionName": "3.52",
-  "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste-test.apk?v=71",
-  "notes": "Widget: großes App-Logo oben, Listenauswahl darunter. Optionen aufgeräumt, Ketten-Auswahl, Märkte auf der Karte, Mint-Symbole, kürzere Neuigkeiten."
+  "versionCode": 72,
+  "versionName": "3.53",
+  "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste-test.apk?v=72",
+  "notes": "Ketten-Auswahl in einer Leiste (Zurück + Märkte mit Foto). Widget: großes App-Logo, Listenauswahl darunter. Optionen aufgeräumt, Märkte auf der Karte, Mint-Symbole, kürzere Neuigkeiten."
  }
 }
