@@ -1,6 +1,6 @@
 {
- "versionCode": 53,
- "versionName": "3.34",
- "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste.apk?v=53",
- "notes": "Aufklapp-Menüs heben sich jetzt mit hellerer Fläche und farbigem Rand vom Hintergrund ab. Neuer Laden direkt aus „Welcher Laden?“ einer Liste."
+ "versionCode": 54,
+ "versionName": "3.35",
+ "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste.apk?v=54",
+ "notes": "Standort eines Ladens jetzt auch auf der Karte setzen: Laden bearbeiten → „Auf Karte“, Laden suchen, Pin hinschieben."
 }
