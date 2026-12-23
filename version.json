@@ -1,6 +1,6 @@
 {
- "versionCode": 60,
- "versionName": "3.41",
- "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste.apk?v=60",
- "notes": "Optionen aufgeräumt: Läden & Labels gibt es nur noch im Läden-Tab unten (ganz unten: „Alle Bereiche & Labels verwalten“)."
+ "versionCode": 61,
+ "versionName": "3.42",
+ "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste.apk?v=61",
+ "notes": "Das gewählte App-Symbol erscheint jetzt auch oben links in der App und im Widget."
 }
