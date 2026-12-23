@@ -1,6 +1,6 @@
 {
- "versionCode": 59,
- "versionName": "3.40",
- "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste.apk?v=59",
- "notes": "Sieben neue Fuchs-Symbole (u. a. Fuchs im Wagen, Fuchs Kind, Fuchs orange). Symbol wechselt jetzt sofort mit „Jetzt übernehmen“. Tastatur verdeckt den Titel nicht mehr."
+ "versionCode": 60,
+ "versionName": "3.41",
+ "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste.apk?v=60",
+ "notes": "Optionen aufgeräumt: Läden & Labels gibt es nur noch im Läden-Tab unten (ganz unten: „Alle Bereiche & Labels verwalten“)."
 }
