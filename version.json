@@ -1,6 +1,6 @@
 {
- "versionCode": 65,
- "versionName": "3.46",
- "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste.apk?v=65",
- "notes": "Gemeinsame Markt-Datenbank: Märkte in deiner Nähe (PLZ) übernehmen und eigene Märkte für alle teilen. Admin gibt neue Märkte frei. Firestore-Regeln bitte aktualisieren."
+ "versionCode": 66,
+ "versionName": "3.47",
+ "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste.apk?v=66",
+ "notes": "Premium wie bei FamPlan: 4,99 € einmalig per PayPal, „Ich habe bezahlt“, Admin schaltet frei – aktuell gratis für alle."
 }
