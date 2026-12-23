@@ -1,6 +1,6 @@
 {
- "versionCode": 58,
- "versionName": "3.39",
- "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste.apk?v=58",
- "notes": "Neu unter Optionen → Darstellung: App-Symbol (Einkaufswagen oder Fuchs), Name auf dem Startbildschirm und eigener Titel in der App."
+ "versionCode": 59,
+ "versionName": "3.40",
+ "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste.apk?v=59",
+ "notes": "Sieben neue Fuchs-Symbole (u. a. Fuchs im Wagen, Fuchs Kind, Fuchs orange). Symbol wechselt jetzt sofort mit „Jetzt übernehmen“. Tastatur verdeckt den Titel nicht mehr."
 }
