@@ -1,6 +1,6 @@
 {
- "versionCode": 51,
- "versionName": "3.32",
- "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste.apk?v=51",
- "notes": "Eine Kachel pro Liste (z. B. DM mit allen DM-Märkten), die App nimmt automatisch den DM, in dem du stehst. Läden-Tab zeigt jetzt Listen und Läden zusammen."
+ "versionCode": 52,
+ "versionName": "3.33",
+ "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste.apk?v=52",
+ "notes": "In einer Liste ohne Laden kannst du oben über „Welcher Laden?“ jetzt direkt einen neuen Laden anlegen."
 }
