@@ -1,6 +1,6 @@
 {
- "versionCode": 45,
- "versionName": "3.26",
- "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste.apk?v=45",
- "notes": "Firebase fest eingebaut: Abgleich ohne Datei-Einlesen. Updates kommen ab jetzt automatisch."
+ "versionCode": 46,
+ "versionName": "3.27",
+ "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste.apk?v=46",
+ "notes": "Test-Update: Wenn ihr das lest, funktionieren die automatischen Updates 🎉"
 }
