@@ -4,9 +4,9 @@
  "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste.apk?v=67",
  "notes": "Testphase: Premium ist gerade gratis zum Ausprobieren (in Tour und Premium-Seite). Neu: bestehende Einkaufslisten importieren (Optionen → Liste importieren oder „Teilen“ aus Bring!/Notizen). Testkanal für den Admin.",
  "test": {
-  "versionCode": 94,
-  "versionName": "3.75",
-  "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste-test.apk?v=94",
-  "notes": "„Käse aus dem Penny“ landet direkt in der Liste Penny (per Alexa oder getippt)."
+  "versionCode": 95,
+  "versionName": "3.76",
+  "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste-test.apk?v=95",
+  "notes": "Blättchen eurer Läden, „Im Angebot?“ bei jedem Eintrag, Angebots-Banner (im Admin schaltbar)."
  }
 }
