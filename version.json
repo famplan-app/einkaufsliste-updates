@@ -4,9 +4,9 @@
  "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste.apk?v=67",
  "notes": "Testphase: Premium ist gerade gratis zum Ausprobieren (in Tour und Premium-Seite). Neu: bestehende Einkaufslisten importieren (Optionen → Liste importieren oder „Teilen“ aus Bring!/Notizen). Testkanal für den Admin.",
  "test": {
-  "versionCode": 90,
-  "versionName": "3.71",
-  "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste-test.apk?v=90",
-  "notes": "Einkaufsliste: Kopf viel kleiner – Fortschritt, Markt und Los in einer Zeile, die Liste steht oben."
+  "versionCode": 91,
+  "versionName": "3.72",
+  "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste-test.apk?v=91",
+  "notes": "Verlauf: wer was auf die Liste gesetzt hat (App oder Alexa), mit Filter."
  }
 }
