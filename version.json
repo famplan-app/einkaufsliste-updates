@@ -4,9 +4,9 @@
  "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste.apk?v=67",
  "notes": "Testphase: Premium ist gerade gratis zum Ausprobieren (in Tour und Premium-Seite). Neu: bestehende Einkaufslisten importieren (Optionen → Liste importieren oder „Teilen“ aus Bring!/Notizen). Testkanal für den Admin.",
  "test": {
-  "versionCode": 89,
-  "versionName": "3.70",
-  "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste-test.apk?v=89",
-  "notes": "FuchsPlan auf Instagram: @fuchsplan. Update-Hinweis für Testversionen repariert."
+  "versionCode": 90,
+  "versionName": "3.71",
+  "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste-test.apk?v=90",
+  "notes": "Einkaufsliste: Kopf viel kleiner – Fortschritt, Markt und Los in einer Zeile, die Liste steht oben."
  }
 }
