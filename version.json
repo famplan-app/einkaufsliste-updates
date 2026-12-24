@@ -4,9 +4,9 @@
  "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste.apk?v=67",
  "notes": "Testphase: Premium ist gerade gratis zum Ausprobieren (in Tour und Premium-Seite). Neu: bestehende Einkaufslisten importieren (Optionen → Liste importieren oder „Teilen“ aus Bring!/Notizen). Testkanal für den Admin.",
  "test": {
-  "versionCode": 120,
-  "versionName": "4.01",
-  "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste-test.apk?v=120",
-  "notes": "4.01: Filialen in der Nähe beim neuen Laden (Pin automatisch), neue Märkte automatisch als Vorschlag in die Datenbank, Optionen neu mit Schnellschaltern und Bereichs-Kacheln, Blättchen-Ergebnisse in Blättchen & Angebote, Angebots-Kampagne"
+  "versionCode": 121,
+  "versionName": "4.02",
+  "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste-test.apk?v=121",
+  "notes": "4.02: Filialen in der Nähe mit kleiner Karte, leuchtendes Mint im hellen Modus, Kachel „Update & Hilfe“ leuchtet bei neuer Version, Updates erscheinen zuverlässiger, Logos Norma und Globus, Reel „Neuer Markt? Schon gefunden.“"
  }
 }
