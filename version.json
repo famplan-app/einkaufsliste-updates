@@ -1,8 +1,8 @@
 {
- "versionCode": 130,
- "versionName": "4.11",
- "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste.apk?v=130",
- "notes": "4.11: Filialen in der Nähe – alle gefundenen Filialen gut sichtbar unter der Karte",
+ "versionCode": 131,
+ "versionName": "4.12",
+ "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste.apk?v=131",
+ "notes": "4.12: Feedback – Absenden bleibt über der Tastatur sichtbar",
  "test": {
   "versionCode": 131,
   "versionName": "4.12",
