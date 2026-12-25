@@ -4,9 +4,9 @@
  "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste.apk?v=67",
  "notes": "Testphase: Premium ist gerade gratis zum Ausprobieren (in Tour und Premium-Seite). Neu: bestehende Einkaufslisten importieren (Optionen → Liste importieren oder „Teilen“ aus Bring!/Notizen). Testkanal für den Admin.",
  "test": {
-  "versionCode": 127,
-  "versionName": "4.08",
-  "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste-test.apk?v=127",
-  "notes": "4.08: Widget mit Gesamtübersicht „Alles · nach Läden“ (Logos je Laden), neue Reels und Beiträge in der Kampagne"
+  "versionCode": 128,
+  "versionName": "4.09",
+  "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste-test.apk?v=128",
+  "notes": "4.09: Alexa-Skill verbinden (Optionen → Familie), Siri über die Web-App, Firestore-Regeln ergänzt"
  }
 }
