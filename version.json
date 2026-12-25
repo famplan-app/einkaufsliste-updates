@@ -1,8 +1,8 @@
 {
- "versionCode": 131,
- "versionName": "4.12",
- "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste.apk?v=131",
- "notes": "4.12: Feedback – Absenden bleibt über der Tastatur sichtbar",
+ "versionCode": 133,
+ "versionName": "4.14",
+ "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste.apk?v=133",
+ "notes": "4.14: Neu – Wer kauft ein?, Vorrat und Rezepte; „Optionen“ heißt jetzt „Mehr“",
  "test": {
   "versionCode": 133,
   "versionName": "4.14",
