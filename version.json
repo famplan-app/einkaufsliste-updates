@@ -4,9 +4,9 @@
  "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste.apk?v=67",
  "notes": "Testphase: Premium ist gerade gratis zum Ausprobieren (in Tour und Premium-Seite). Neu: bestehende Einkaufslisten importieren (Optionen → Liste importieren oder „Teilen“ aus Bring!/Notizen). Testkanal für den Admin.",
  "test": {
-  "versionCode": 129,
-  "versionName": "4.10",
-  "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste-test.apk?v=129",
-  "notes": "4.10: Siri-Kurzbefehl fürs iPhone über die Web-App, kleine Verbesserungen"
+  "versionCode": 130,
+  "versionName": "4.11",
+  "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste-test.apk?v=130",
+  "notes": "4.11: Filialen in der Nähe – alle gefundenen Filialen gut sichtbar unter der Karte"
  }
 }
