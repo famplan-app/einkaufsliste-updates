@@ -4,9 +4,9 @@
  "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste.apk?v=135",
  "notes": "4.16: Neu – Wer kauft ein?, Vorrat und Rezepte; „Optionen“ heißt jetzt „Mehr“",
  "test": {
-  "versionCode": 141,
-  "versionName": "4.22",
-  "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste-test.apk?v=141",
-  "notes": "4.22: Tablet-Anmeldung übersichtlicher"
+  "versionCode": 142,
+  "versionName": "4.23",
+  "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste-test.apk?v=142",
+  "notes": "4.23: Alexa-Liste auch auf Tablet und iPhone, neue Tablet-Ansicht"
  }
 }
