@@ -1,12 +1,12 @@
 {
-  "versionCode": 143,
-  "versionName": "4.24",
-  "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste.apk?v=143",
-  "notes": "4.24: Neu – Alexa-Liste auch auf Familien-Tablet und iPhone, Tablet-Ansicht, Ketten-Labels automatisch, neues Design der Einkaufsliste",
-  "test": {
-    "versionCode": 143,
-    "versionName": "4.24",
-    "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste-test.apk?v=143",
-    "notes": "4.24: Neues Design für Einkaufsliste und Tablet"
-  }
+ "versionCode": 143,
+ "versionName": "4.24",
+ "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste.apk?v=143",
+ "notes": "4.24: Neu – Alexa-Liste auch auf Familien-Tablet und iPhone, Tablet-Ansicht, Ketten-Labels automatisch, neues Design der Einkaufsliste",
+ "test": {
+  "versionCode": 144,
+  "versionName": "4.25",
+  "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste-test.apk?v=144",
+  "notes": "4.25: Alles auf einen Blick – wie im Widget"
+ }
 }
