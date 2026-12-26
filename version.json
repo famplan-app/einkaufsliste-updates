@@ -4,9 +4,9 @@
  "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste.apk?v=135",
  "notes": "4.16: Neu – Wer kauft ein?, Vorrat und Rezepte; „Optionen“ heißt jetzt „Mehr“",
  "test": {
-  "versionCode": 135,
-  "versionName": "4.16",
-  "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste-test.apk?v=135",
-  "notes": "4.16: kleine Verbesserungen"
+  "versionCode": 136,
+  "versionName": "4.17",
+  "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste-test.apk?v=136",
+  "notes": "4.17: Neu – Familien-Tablet ohne eigenes Konto"
  }
 }
