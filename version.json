@@ -4,9 +4,9 @@
  "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste.apk?v=135",
  "notes": "4.16: Neu – Wer kauft ein?, Vorrat und Rezepte; „Optionen“ heißt jetzt „Mehr“",
  "test": {
-  "versionCode": 137,
-  "versionName": "4.18",
-  "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste-test.apk?v=137",
-  "notes": "4.18: Neu – Tablet-Ansicht im Querformat"
+  "versionCode": 138,
+  "versionName": "4.19",
+  "apk": "https://raw.githubusercontent.com/famplan-app/einkaufsliste-updates/main/Einkaufsliste-test.apk?v=138",
+  "notes": "4.19: Kleinere Verbesserungen"
  }
 }
